@@ -8,11 +8,11 @@ A Walkman-inspired skeuomorphic desktop music player crafted in C# with Windows 
 
 | Preview 1 | Preview 2 | Preview 3 |
 | :---: | :---: | :---: |
-| ![Preview 1](1.PNG) | ![Preview 2](2.PNG) | ![Preview 3](3.PNG) |
+| ![Preview 1](1.png) | ![Preview 2](2.png) | ![Preview 3](3.png) |
 
 | Preview 4 | Preview 5 |
 | :---: | :---: |
-| ![Preview 4](4.PNG) | ![Preview 5](5.PNG) |
+| ![Preview 4](4.png) | ![Preview 5](5.png) |
 
 ---
 

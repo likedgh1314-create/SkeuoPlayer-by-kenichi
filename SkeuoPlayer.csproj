@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net11.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+
+    <!-- 关键：源代码大量使用 [ComImport]，.NET 5+ 必须开启内置 COM 互操作 -->
+    <BuiltInComInteropSupport>true</BuiltInComInteropSupport>
+
+    <AssemblyName>SkeuoPlayer</AssemblyName>
+    <RootNamespace>SkeuoPlayer</RootNamespace>
+    <StartupObject>SkeuoPlayer.Program</StartupObject>
+
+    <!-- 应用程序图标（与 .csproj 同目录或按实际相对路径调整） -->
+    <ApplicationIcon>walkman_w.ico</ApplicationIcon>
+
+    <ApplicationVisualStyles>true</ApplicationVisualStyles>
+    <ApplicationHighDpiMode>SystemAware</ApplicationHighDpiMode>
+  </PropertyGroup>
+
+</Project>
